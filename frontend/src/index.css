@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+*{
+
+  /* margin: 0;
+  padding: 0;
+  box-sizing: border-box; */
+  font-family: 'Saira', sans-serif;
+}
+
+
+/* html, :host {
+    line-height: 3.5;
+}
+
+nav {
+      margin: 0 20px;
+}
+
+header {
+    padding: 20px 30px;
+} */
